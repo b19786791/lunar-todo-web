@@ -1,0 +1,26 @@
+{
+  "name": "農曆待辦（LunarTodo）",
+  "short_name": "農曆待辦",
+  "description": "國曆與農曆雙顯示待辦提醒、倒數與紀念、LINE 雲端自動推播",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDFBF7",
+  "theme_color": "#1F6E5C",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
